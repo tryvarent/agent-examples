@@ -1,0 +1,37 @@
+{
+  "transaction_hash": "0x5ecd1bf04295e885f9b18b8dbaf8050dfc7cad6a81f62d5a56d1b4cf6759dfa4",
+  "chain": "robinhood",
+  "chain_id": 4663,
+  "verdict": "insufficient_evidence",
+  "observations": [
+    {
+      "provider": "robinhood",
+      "state": "unavailable",
+      "error": "URLError"
+    },
+    {
+      "provider": "publicnode",
+      "state": "unavailable",
+      "error": "URLError"
+    }
+  ],
+  "limitations": [
+    "RPC agreement is corroboration, not cryptographic proof.",
+    "A failed receipt does not reveal the failure cause.",
+    "A successful source transaction does not establish bridge delivery.",
+    "Finality is not evaluated in this prototype.",
+    "Transaction value is the requested native-asset value, not proof of token delivery.",
+    "RPC providers may share underlying infrastructure."
+  ],
+  "summary": {
+    "verdict": "insufficient_evidence",
+    "observed_receipts": 0,
+    "total_providers": 2,
+    "receipt_status": null,
+    "transaction_value_wei": null,
+    "block_number": null,
+    "finality": "not_evaluated"
+  },
+  "display_report": "Receipt status: undetermined | Native transaction value: undetermined wei | Provider verdict: insufficient_evidence | Receipts observed: 0/2 | Finality: not evaluated.",
+  "report_sha256": "c9a42a480ca1e93b11af880b5d4c24e1e572d732731f9a246057d4c12756ab9f"
+}
